@@ -2,11 +2,11 @@ name: Update streak stats
 
 on:
   schedule:
-    - cron: "0 3 * * *" # Run every day at 03:00 UTC
+    - cron: "0 3 * * *"
   push:
     paths:
-      - ".github/workflows/streak-stats.yml" # Run any time this workflow file is modified
-  workflow_dispatch: # Allows you to run it manually from the Actions tab
+      - ".github/workflows/streak-stats.yml"
+  workflow_dispatch:
 
 jobs:
   build:
@@ -14,18 +14,26 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v7
-      
-      - name: Generate streak stats
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Dark Theme Streak Stats
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&theme=dark&background=000E1B&border=FF6300&stroke=FF6300&ring=FF6300&fire=FF3D00&currStreakNum=FFE9DA&sideNums=FF6300&sideLabels=FFE9DA&dates=FFE9DA&locale=en
-          path: profile/streak.svg
-          
+          options: user=${{ github.repository_owner }}&background=000E1B&border=FF6300&stroke=FF6300&ring=FF6300&fire=FB8C00&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF6300&sideLabels=FB8C00&dates=90A4AE&border_radius=8&disable_animations=true
+          path: profile/streak-dark.svg
+
+      - name: Generate Light Theme Streak Stats
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&background=FFFFFF&border=FF6300&stroke=FF6300&ring=FF6300&fire=FB8C00&currStreakNum=000E1B&sideNums=000E1B&currStreakLabel=FF6300&sideLabels=E65100&dates=455A64&border_radius=8&disable_animations=true
+          path: profile/streak-light.svg
+
       - name: Commit streak stats
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add profile/streak.svg
-          git commit -m "Update streak stats with custom theme" || exit 0
+          git add profile/streak-dark.svg profile/streak-light.svg
+          git diff --staged --quiet || git commit -m "Update dark and light streak stats"
+          git pull --rebase origin main
           git push

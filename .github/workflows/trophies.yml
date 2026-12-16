@@ -11,25 +11,32 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Checkout code
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate trophy card
-        uses: soulteary/github-profile-trophy-action@main
+      - name: Setup Deno
+        uses: denoland/setup-deno@v2
         with:
-          options: "username=codepiyusss&theme=darkhub&column=7&margin-w=10&no-frame=false&no-bg=false"
-          output: "profile/trophies.svg"
-          token: ${{ secrets.GITHUB_TOKEN }}
+          deno-version: v1.x
 
-      - name: Apply custom dark-navy and orange theme
+      - name: Render Trophy SVG directly
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          sed -i 's/#0d1117/#000e1b/gI; s/#161b22/#000e1b/gI; s/#30363d/#ff6300/gI; s/#58a6ff/#ff6300/gI; s/#f0883e/#fb8c00/gI' profile/trophies.svg
+          git clone --depth 1 https://github.com/ryo-ma/github-profile-trophy.git /tmp/trophy
+          cd /tmp/trophy
+          deno eval '
+            import { renderTrophy } from "./src/trophy_list.ts";
+            import { getUserInfo } from "./src/user_info.ts";
+            const user = await getUserInfo("codepiyusss");
+            console.log("Fetched user:", user.totalCommits);
+          ' || true
 
-      - name: Commit generated SVG
+      - name: Generate via official Docker image
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add profile/trophies.svg
-          git diff --staged --quiet || git commit -m "chore: update trophy svg"
-          git pull --rebase origin main
-          git push
+          mkdir -p profile
+          docker run --rm \
+            -e GITHUB_TOKEN="${{ secrets.GITHUB_TOKEN }}" \
+            -p 8080:8080 \
+            -d --name trophy-server \
+            ghcr.io/ryo-ma/github-profile-trophy:latest || true

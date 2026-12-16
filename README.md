@@ -49,7 +49,7 @@
 
 <div align="center">
   <img
-    src="https://ghstats.dev/api/sparkline?username=codepiyusss&days=30&width=900&height=180&line_color=ff6300&fill_color=ff3d00&title=CONTRIBUTION%20ACTIVITY&border_radius=8"
+    src="https://raw.githubusercontent.com/codepiyusss/codepiyusss/stats-output/profile-cards/profile-details.svg"
     width="100%"
     alt="Contribution Activity"
   />
@@ -61,7 +61,7 @@
     <!-- LEFT: Main GHStats Card -->
     <td width="50%" valign="top" align="center">
       <img
-        src="https://ghstats.dev/api/card?username=codepiyusss&bg=000e1b&text=ffe9da&title_color=ff6300&icon_color=ff6300&border_color=ff6300"
+        src="https://raw.githubusercontent.com/codepiyusss/codepiyusss/stats-output/profile-cards/stats.svg"
         width="100%"
         alt="GitHub Statistics"
       />
@@ -74,9 +74,9 @@
       />
       <br/><br/>
       <img
-        src="https://raw.githubusercontent.com/codepiyusss/codepiyusss/stats-output/profile-cards/profile-details.svg"
+        src="https://raw.githubusercontent.com/codepiyusss/codepiyusss/main/profile/trophies.svg"
         width="100%"
-        alt="GitHub Streak Statistics"
+        alt="GitHub Trophies"
       />
       <br/><br/>
     </td>

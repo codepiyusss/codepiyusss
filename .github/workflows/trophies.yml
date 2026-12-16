@@ -14,29 +14,98 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Deno
-        uses: denoland/setup-deno@v2
-        with:
-          deno-version: v1.x
-
-      - name: Render Trophy SVG directly
+      - name: Generate custom themed Trophies SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          git clone --depth 1 https://github.com/ryo-ma/github-profile-trophy.git /tmp/trophy
-          cd /tmp/trophy
-          deno eval '
-            import { renderTrophy } from "./src/trophy_list.ts";
-            import { getUserInfo } from "./src/user_info.ts";
-            const user = await getUserInfo("codepiyusss");
-            console.log("Fetched user:", user.totalCommits);
-          ' || true
-
-      - name: Generate via official Docker image
+          USERNAME: codepiyusss
         run: |
           mkdir -p profile
-          docker run --rm \
-            -e GITHUB_TOKEN="${{ secrets.GITHUB_TOKEN }}" \
-            -p 8080:8080 \
-            -d --name trophy-server \
-            ghcr.io/ryo-ma/github-profile-trophy:latest || true
+          python3 - << 'EOF'
+          import os, json, urllib.request
+
+          token = os.environ["GITHUB_TOKEN"]
+          user = os.environ["USERNAME"]
+
+          query = """
+          query($login: String!) {
+            user(login: $login) {
+              followers { totalCount }
+              repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
+                totalCount
+                nodes { stargazerCount }
+              }
+              contributionsCollection {
+                totalCommitContributions
+                totalPullRequestContributions
+                totalIssueContributions
+                totalPullRequestReviewContributions
+              }
+            }
+          }
+          """
+
+          req = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": query, "variables": {"login": user}}).encode(),
+              headers={"Authorization": f"bearer {token}", "Content-Type": "application/json"},
+          )
+          data = json.loads(urllib.request.urlopen(req).read())["data"]["user"]
+
+          stars = sum(r["stargazerCount"] for r in data["repositories"]["nodes"])
+          repos = data["repositories"]["totalCount"]
+          followers = data["followers"]["totalCount"]
+          c = data["contributionsCollection"]
+          commits = c["totalCommitContributions"]
+          prs = c["totalPullRequestContributions"]
+          issues = c["totalIssueContributions"]
+          reviews = c["totalPullRequestReviewContributions"]
+
+          def rank(val, thresholds):
+              ranks = [("SSS", "#ff6300"), ("SS", "#ff6300"), ("S", "#fb8c00"), ("AAA", "#fb8c00"), ("AA", "#ffa726"), ("A", "#ffb74d"), ("B", "#90a4ae"), ("C", "#607d8b")]
+              for (r, col), t in zip(ranks, thresholds):
+                  if val >= t:
+                      return r, col, min(100, int((val / max(t, 1)) * 100))
+              return "C", "#607d8b", min(100, int((val / max(thresholds[-1], 1)) * 100))
+
+          items = [
+              ("Stars", stars, [500, 200, 100, 50, 25, 10, 3, 1]),
+              ("Commits", commits, [2000, 1000, 500, 250, 100, 50, 10, 1]),
+              ("PRs", prs, [200, 100, 50, 25, 10, 5, 2, 1]),
+              ("Issues", issues, [200, 100, 50, 25, 10, 5, 2, 1]),
+              ("Reviews", reviews, [200, 100, 50, 25, 10, 5, 2, 1]),
+              ("Repos", repos, [100, 50, 30, 20, 10, 5, 2, 1]),
+              ("Followers", followers, [500, 200, 100, 50, 25, 10, 3, 1]),
+          ]
+
+          w, h, gap = 115, 118, 10
+          total_w = len(items) * w + (len(items) - 1) * gap
+          cards = []
+          for i, (title, val, thresh) in enumerate(items):
+              r, col, pct = rank(val, thresh)
+              x = i * (w + gap)
+              bar_w = int((w - 24) * pct / 100)
+              cards.append(f"""
+              <g transform="translate({x}, 0)">
+                <rect width="{w}" height="{h}" rx="8" fill="#000e1b" stroke="#ff6300" stroke-width="1.5"/>
+                <text x="{w/2}" y="22" fill="#ff6300" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="700" text-anchor="middle">{title}</text>
+                <circle cx="{w/2}" cy="54" r="20" fill="#001930" stroke="{col}" stroke-width="2"/>
+                <text x="{w/2}" y="59" fill="{col}" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="800" text-anchor="middle">{r}</text>
+                <text x="{w/2}" y="89" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="600" text-anchor="middle">{val}</text>
+                <rect x="12" y="99" width="{w-24}" height="5" rx="2.5" fill="#002647"/>
+                <rect x="12" y="99" width="{bar_w}" height="5" rx="2.5" fill="#fb8c00"/>
+              </g>""")
+
+          svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{h}" viewBox="0 0 {total_w} {h}">{"".join(cards)}</svg>'
+          with open("profile/trophies.svg", "w", encoding="utf-8") as f:
+              f.write(svg)
+          print("Generated profile/trophies.svg successfully")
+          EOF
+
+      - name: Commit generated SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add profile/trophies.svg
+          git diff --staged --quiet || git commit -m "chore: update trophy svg"
+          git pull --rebase origin main
+          git push

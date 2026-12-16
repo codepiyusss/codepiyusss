@@ -1,0 +1,34 @@
+name: Generate Trophies
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Generate trophy card
+        uses: soulteary/github-profile-trophy-action@v1
+        with:
+          options: "username=codepiyusss&theme=darkhub&column=7&margin-w=10&no-frame=false&no-bg=false"
+          output: "profile/trophies.svg"
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Apply custom dark-navy and orange theme
+        run: |
+          sed -i 's/#0d1117/#000e1b/gI; s/#161b22/#000e1b/gI; s/#30363d/#ff6300/gI; s/#58a6ff/#ff6300/gI; s/#f0883e/#fb8c00/gI' profile/trophies.svg
+
+      - name: Commit generated SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add profile/trophies.svg
+          git diff --staged --quiet || git commit -m "chore: update trophy svg"
+          git push

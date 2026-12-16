@@ -97,5 +97,13 @@
 [![Telegram](https://img.shields.io/badge/telegram-001930?style=for-the-badge&logo=telegram&logoColor=ff6300)](https://t.me/p_yussh)
 [![Reddit](https://img.shields.io/badge/Reddit-001930?style=for-the-badge&logo=reddit&logoColor=ff6300)](https://www.reddit.com/user/pyussh/)
 
+<p align="center">
+  <img
+    src="https://github-profile-trophy-ruddy.vercel.app/?username=codepiyusss&theme=darkhub"
+    alt="GitHub Trophies"
+    width="100%"
+  />
+</p>
+
 <br>
 <sub>with great powers comes no repository....</sub>

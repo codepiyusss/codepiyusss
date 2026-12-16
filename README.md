@@ -59,7 +59,7 @@
 <table width="100%" border="0">
   <tr>
     <!-- LEFT: Main GHStats Card -->
-    <td width="50%" valign="top" align="center">
+    <td width="50%" align="center">
       <img
         src="https://raw.githubusercontent.com/codepiyusss/codepiyusss/stats-output/profile-cards/stats.svg"
         width="100%"

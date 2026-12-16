@@ -49,9 +49,9 @@
 
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/codepiyusss/codepiyusss/stats-output/profile-cards/profile-details.svg"
+    src="https://gitshine.com/card/codepiyusss"
     width="100%"
-    alt="Contribution Activity"
+    alt="Activity"
   />
 </div>
 
@@ -74,9 +74,9 @@
       />
       <br/><br/>
       <img
-        src="https://raw.githubusercontent.com/codepiyusss/codepiyusss/main/profile/trophies.svg"
+        src="https://raw.githubusercontent.com/codepiyusss/codepiyusss/stats-output/profile-cards/profile-details.svg"
         width="100%"
-        alt="GitHub Trophies"
+        alt="Contribution Graph"
       />
       <br/><br/>
     </td>

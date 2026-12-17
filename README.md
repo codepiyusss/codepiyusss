@@ -1,13 +1,12 @@
 # Piyush <img src="https://raw.githubusercontent.com/vinkay215/vinkay215/refs/heads/main/img/verified.gif" width=20 />
 
-<p align="center"><img src="./.github/assets/divider.svg" width="100%" alt="" /></p>
-
-<p align="center">
+<!-- <p align="center">
   <img
     src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=18&duration=1500&pause=1500&color=FF6300&center=false&vCenter=true&width=435&lines=श्री+गणेशाय+नमः;कर्मण्येवाधिकारस्ते+मा+फलेषु+कदाचन;न+हि+ज्ञानेन+सदृशं+पवित्रमिह+विद्यते;उद्यमेन+हि+सिध्यन्ति+कार्याणि+न+मनोरथैः"
     alt="Mantra"
   />
 </p>
+-->
 
 ![Profile Views](https://komarev.com/ghpvc/?username=codepiyusss&label=▶︎&style=for-the-badge&color=001930&base=5796)
 [![GitHub Followers](https://img.shields.io/github/followers/codepiyusss?style=for-the-badge&color=001930&labelColor=001930&logo=github&logoColor=ff6300)](https://github.com/codepiyusss?tab=followers)
@@ -21,20 +20,22 @@
 
 `I like building things`, `breaking them`, `and figuring out why they broke`.
 
+<p align="center"><img src="profile/divider.svg" alt="" /></p>
 
+### `// arsenal`
 
-### `// currently`
-
-<p align="left">    
-      <img src="https://img.shields.io/badge/PYTHON-001930?style=for-the-badge&logo=python&logoColor=ff6300&labelColor=001930" alt="Python">
-      <img src="https://img.shields.io/badge/AI-001930?style=for-the-badge&logo=metaai&logoColor=ff6300&labelColor=001930" alt="AI">
-      <img src="https://img.shields.io/badge/MACHINE_LEARNING-001930?style=for-the-badge&logo=scikit-learn&logoColor=ff6300&labelColor=001930" alt="Machine Learning">
-      <img src="https://img.shields.io/badge/GIT-001930?style=for-the-badge&logo=git&logoColor=ff6300&labelColor=001930" alt="Git">
-      <img src="https://img.shields.io/badge/GITHUB-001930?style=for-the-badge&logo=github&logoColor=ff6300&labelColor=001930" alt="Github">
-      <img src="https://img.shields.io/badge/Scikit Learn-001930?style=for-the-badge&logo=scikitlearn&logoColor=ff6300&labelColor=001930" alt="SciKitLearn">
-      <img src="https://img.shields.io/badge/Flask-001930?style=for-the-badge&logo=flask&logoColor=ff6300&labelColor=001930" alt="Flask">
-      <img src="https://img.shields.io/badge/Java-001930?style=for-the-badge&logo=openjdk&logoColor=ff6300&labelColor=001930" alt="java">
-      <img src="https://img.shields.io/badge/Node.js-001930?style=for-the-badge&logo=node.js&logoColor=ff6300&labelColor=001930" alt="Node.js">
+<p align="Center">
+        <!-- <img src="https://skillicons.dev/icons?i=py,java,ts,js,c,react,nextjs,tailwind,threejs,nodejs,sklearn,flask,numpy,pandas,mysql,sqlite,vercel,githubactions,git,github,blender,ae&perline=13&theme=dark" alt="Tech Stack Icons" /> -->
+        <img src="https://img.shields.io/badge/PYTHON-001930?style=for-the-badge&logo=python&logoColor=ff6300&labelColor=001930" alt="Python">
+        <img src="https://img.shields.io/badge/AI-001930?style=for-the-badge&logo=metaai&logoColor=ff6300&labelColor=001930" alt="AI">
+        <img src="https://img.shields.io/badge/MACHINE_LEARNING-001930?style=for-the-badge&logo=scikit-learn&logoColor=ff6300&labelColor=001930" alt="Machine Learning">
+        <img src="https://img.shields.io/badge/GIT-001930?style=for-the-badge&logo=git&logoColor=ff6300&labelColor=001930" alt="Git">
+        <img src="https://img.shields.io/badge/GITHUB-001930?style=for-the-badge&logo=github&logoColor=ff6300&labelColor=001930" alt="Github">
+        <img src="https://img.shields.io/badge/Scikit Learn-001930?style=for-the-badge&logo=scikitlearn&logoColor=ff6300&labelColor=001930" alt="SciKitLearn">
+        <img src="https://img.shields.io/badge/Flask-001930?style=for-the-badge&logo=flask&logoColor=ff6300&labelColor=001930" alt="Flask">
+        <img src="https://img.shields.io/badge/Java-001930?style=for-the-badge&logo=openjdk&logoColor=ff6300&labelColor=001930" alt="java">
+        <img src="https://img.shields.io/badge/Node.js-001930?style=for-the-badge&logo=node.js&logoColor=ff6300&labelColor=001930" alt="Node.js">
+      </a>
 </p>
 
 

@@ -1,6 +1,11 @@
 # Piyush <img src="https://raw.githubusercontent.com/vinkay215/vinkay215/refs/heads/main/img/verified.gif" width=20 />
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=18&duration=1500&pause=1500&color=FF6300&center=false&vCenter=true&width=435&lines=श्री+गणेशाय+नमः;कर्मण्येवाधिकारस्ते+मा+फलेषु+कदाचन;न+हि+ज्ञानेन+सदृशं+पवित्रमिह+विद्यते;उद्यमेन+हि+सिध्यन्ति+कार्याणि+न+मनोरथैः)
+<p align="center">
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=18&duration=1500&pause=1500&color=FF6300&center=false&vCenter=true&width=435&lines=श्री+गणेशाय+नमः;कर्मण्येवाधिकारस्ते+मा+फलेषु+कदाचन;न+हि+ज्ञानेन+सदृशं+पवित्रमिह+विद्यते;उद्यमेन+हि+सिध्यन्ति+कार्याणि+न+मनोरथैः"
+    alt="Mantra"
+  />
+</p>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=codepiyusss&label=▶︎&style=for-the-badge&color=001930&base=5796)
 [![GitHub Followers](https://img.shields.io/github/followers/codepiyusss?style=for-the-badge&color=001930&labelColor=001930&logo=github&logoColor=ff6300)](https://github.com/codepiyusss?tab=followers)
@@ -14,11 +19,11 @@
 
 `I like building things`, `breaking them`, `and figuring out why they broke`.
 
----
+
 
 ### `// currently`
 
-<p>    
+<p align="left">    
       <img src="https://img.shields.io/badge/PYTHON-001930?style=for-the-badge&logo=python&logoColor=ff6300&labelColor=001930" alt="Python">
       <img src="https://img.shields.io/badge/AI-001930?style=for-the-badge&logo=metaai&logoColor=ff6300&labelColor=001930" alt="AI">
       <img src="https://img.shields.io/badge/MACHINE_LEARNING-001930?style=for-the-badge&logo=scikit-learn&logoColor=ff6300&labelColor=001930" alt="Machine Learning">
@@ -30,7 +35,7 @@
       <img src="https://img.shields.io/badge/Node.js-001930?style=for-the-badge&logo=node.js&logoColor=ff6300&labelColor=001930" alt="Node.js">
 </p>
 
----
+
 
 ### `// activity`
 
@@ -43,7 +48,7 @@
   />
 </p>
 
----
+
 
 ### `// stats`
 
@@ -85,9 +90,17 @@
 
 
 
----
+### `// Trophies`
 
-### `// web`
+<p align="center">
+  <img
+    src="https://github-profile-trophy-ruddy.vercel.app/?username=codepiyusss&theme=darkhub"
+    alt="GitHub Trophies"
+    width="100%"
+  />
+</p>
+
+### `// socials`
 
 [![GitHub](https://img.shields.io/badge/GitHub-001930?style=for-the-badge&logo=github&logoColor=ff6300)](https://github.com/codepiyusss)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-001930?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0nMjU2JyBoZWlnaHQ9JzI1NicgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSd4TWlkWU1pZCcgdmlld0JveD0nMCAwIDI1NiAyNTYnPjxwYXRoIGQ9J00yMTguMTIzIDIxOC4xMjdoLTM3LjkzMXYtNTkuNDAzYzAtMTQuMTY1LS4yNTMtMzIuNC0xOS43MjgtMzIuNC0xOS43NTYgMC0yMi43NzkgMTUuNDM0LTIyLjc3OSAzMS4zNjl2NjAuNDNoLTM3LjkzVjk1Ljk2N2gzNi40MTN2MTYuNjk0aC41MWEzOS45MDcgMzkuOTA3IDAgMCAxIDM1LjkyOC0xOS43MzNjMzguNDQ1IDAgNDUuNTMzIDI1LjI4OCA0NS41MzMgNTguMTg2bC0uMDE2IDY3LjAxM1pNNTYuOTU1IDc5LjI3Yy0xMi4xNTcuMDAyLTIyLjAxNC05Ljg1Mi0yMi4wMTYtMjIuMDA5LS4wMDItMTIuMTU3IDkuODUxLTIyLjAxNCAyMi4wMDgtMjIuMDE2IDEyLjE1Ny0uMDAzIDIyLjAxNCA5Ljg1MSAyMi4wMTYgMjIuMDA4QTIyLjAxMyAyMi4wMTMgMCAwIDEgNTYuOTU1IDc5LjI3bTE4Ljk2NiAxMzguODU4SDM3Ljk1Vjk1Ljk2N2gzNy45N3YxMjIuMTZaTTIzNy4wMzMuMDE4SDE4Ljg5QzguNTgtLjA5OC4xMjUgOC4xNjEtLjAwMSAxOC40NzF2MjE5LjA1M2MuMTIyIDEwLjMxNSA4LjU3NiAxOC41ODIgMTguODkgMTguNDc0aDIxOC4xNDRjMTAuMzM2LjEyOCAxOC44MjMtOC4xMzkgMTguOTY2LTE4LjQ3NFYxOC40NTRjLS4xNDctMTAuMzMtOC42MzUtMTguNTg4LTE4Ljk2Ni0xOC40NTMnIGZpbGw9JyNmZmYnLz48L3N2Zz4K)](https://www.linkedin.com/in/codepiyusss/)
@@ -97,13 +110,6 @@
 [![Telegram](https://img.shields.io/badge/telegram-001930?style=for-the-badge&logo=telegram&logoColor=ff6300)](https://t.me/p_yussh)
 [![Reddit](https://img.shields.io/badge/Reddit-001930?style=for-the-badge&logo=reddit&logoColor=ff6300)](https://www.reddit.com/user/pyussh/)
 
-<p align="center">
-  <img
-    src="https://github-profile-trophy-ruddy.vercel.app/?username=codepiyusss&theme=darkhub"
-    alt="GitHub Trophies"
-    width="100%"
-  />
-</p>
 
 <br>
 <sub>with great powers comes no repository....</sub>

@@ -76,7 +76,7 @@
     </td>
     <td width="50%" valign="top" align="center">
       <img
-        src="profile/streak.svg"
+        src="profile/streak-dark.svg"
         width="100%"
         alt="GitHub Streak Statistics"
       />
